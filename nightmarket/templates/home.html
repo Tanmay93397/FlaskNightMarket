@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="hero-section d-flex align-items-center text-center text-white">
+    <div class="container">
+
+        <img src="{{ url_for('static', filename='logo.png') }}"
+     class="logo-glow mb-4"
+     width="300">
+
+<h1 class="display-3 glow-text">
+    Welcome to NightMarket
+</h1>
+
+<p class="lead mt-3">
+    Buy and sell exclusive digital items in the dark.
+</p>
+
+<a href="{{ url_for('market_page') }}"
+   class="btn glow-button mt-4">
+    Enter the Market
+</a>
+
+    </div>
+</section>
+
+<!-- FEATURES SECTION -->
+<section class="features py-5 text-white">
+    <div class="container">
+        <div class="row text-center">
+
+            <div class="col-md-4 mb-4">
+                <h3>⚡ Fast Trading</h3>
+                <p>Instant buying and selling with secure transactions.</p>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h3>🔒 Secure System</h3>
+                <p>Encrypted authentication and protected user accounts.</p>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h3>💎 Exclusive Items</h3>
+                <p>Discover rare and premium digital products.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}
+
+
+
+
